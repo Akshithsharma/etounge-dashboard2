@@ -237,7 +237,7 @@ def speak_text(text, prefer='pyttsx3', repeats=1):
 
 # ---------- Prediction Utilities ----------
 class DummyModel:
-    def _init_(self, classes=None):
+    def __init__(self, classes=None):   # <-- fixed
         self.classes_ = classes or ["Herb_A", "Herb_B", "Herb_C"]
 
     def predict(self, X):
