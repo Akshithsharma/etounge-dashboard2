@@ -1,0 +1,14 @@
+RasaSense — E-Tongue Report
+Timestamp: 2025-09-23 22:47:45
+Predicted: 7 (Confidence: 45.31%)
+
+Sensor values:
+ - pH: 5.8
+ - Color_R: 217.0
+ - Color_G: 117.0
+ - Color_B: 61.0
+ - TDS_ppm: 228.0
+ - Temperature_C: 30.18
+ - Humidity_pct: 49.03
+ - Gas_VOC_ppb: 101.0
+ - Adulteration_Status: Adulterated

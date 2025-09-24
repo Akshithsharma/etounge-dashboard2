@@ -1,0 +1,7 @@
+streamlit
+joblib
+pandas
+pyserial
+scikit-learn
+reportlab
+
